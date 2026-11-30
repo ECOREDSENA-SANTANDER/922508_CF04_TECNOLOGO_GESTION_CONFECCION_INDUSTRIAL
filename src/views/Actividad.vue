@@ -11,7 +11,6 @@
 
 <script>
 import ActividadController from '@ecored-sena/boulder-kit/plugin/components/actividad/ActividadController.vue'
-
 export default {
   name: 'ActividadDidactica',
   components: {
@@ -19,10 +18,10 @@ export default {
   },
   data: () => ({
     cuestionario: {
-      tema: 'Microcontroladores y sensores',
+      tema: 'Ensamble industrial de prendas en tejido plano y de punto',
       titulo: 'Cuestionario',
       introduccion:
-        '<b> Objetivo:</b> Evaluar la comprensión y el uso adecuado de las herramientas básicas en la ventana <em>Board</em> del <em>software</em> EAGLE.',
+        '<b> Objetivo:</b> verificar conocimientos sobre preparación, ensamble, terminación y control técnico de prendas en tejido plano y de punto.',
       barajarPreguntas: true,
       titulo_aprobado: '¡BUEN TRABAJO!',
       titulo_reprobado: 'VUELVA A INTENTARLO',
@@ -30,477 +29,725 @@ export default {
         {
           id: 1,
           texto:
-            '¿Cuál es la función principal de la herramienta <em>Layer</em> en la ventana <em>Board</em>?',
+            '¿Qué debe verificarse antes de autorizar el ensamble de una nueva referencia?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto: 'La cantidad de prendas exhibidas en el punto comercial.',
               esCorrecta: false,
             },
             {
               id: 'b',
               texto:
-                'Seleccionar y editar capas que identifican márgenes, pistas y componentes.',
+                'La ficha técnica vigente y la muestra de costura aprobada.',
               esCorrecta: true,
             },
             {
               id: 'c',
-              texto: 'Ajustar automáticamente las pistas de cada componente.',
+              texto: 'La ubicación de las prendas dentro del almacén final.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Modificar el tamaño de los componentes.',
+              texto:
+                'La preferencia estética individual del personal del módulo.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto:
+            'Se comprende que la documentación vigente y la muestra conforme autorizan el inicio del ensamble.',
           mensaje_incorrecto:
-            'Lo sentimos, su respuesta no es la correcta. <em>Board</em> del <em>software</em> EAGLE.',
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos técnicos abordados.',
         },
         {
           id: 2,
           texto:
-            '¿Qué herramienta permite agregar texto en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen1.png',
+            '¿Qué diferencia técnica existe entre una puntada y una costura?',
+          imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: '<em>Auto</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: '<em>Text</em>',
-              esCorrecta: true,
-            },
-            {
-              id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 3,
-          texto: '¿Para qué sirve la herramienta <em>Show</em> en EAGLE?',
-          imagen: '@/assets/actividad/imagen1.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Para borrar conexiones.',
+              texto: 'La puntada define el ancho y la costura define el color.',
               esCorrecta: false,
             },
             {
               id: 'b',
               texto:
-                'Para cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+                'La puntada identifica la tela y la costura identifica el hilo.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Para agregar nuevas capas.',
+              texto:
+                'La puntada identifica la máquina y la costura su velocidad.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Para resaltar conexiones de pines.',
+              texto:
+                'La puntada forma enlaces de hilo y la costura dispone materiales.',
               esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se distinguen la formación de los hilos y la disposición de las piezas en la unión.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos técnicos abordados.',
+        },
+        {
+          id: 3,
+          texto:
+            '¿Qué decisión corresponde ante una discrepancia entre la ficha técnica y la muestra física?',
+          imagen: '@/assets/actividad/imagen3.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Detener el inicio y solicitar aclaración documentada de la diferencia.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto:
+                'Aplicar la muestra sin revisar la versión técnica del producto.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Elegir el método de costura que reduzca más el tiempo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Autorizar la producción y registrar la diferencia al terminar.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se reconoce la necesidad de resolver y registrar discrepancias antes de producir el lote.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos técnicos abordados.',
         },
         {
           id: 4,
           texto:
-            '¿Qué botón se utiliza para cambiar entre las ventanas <em>Schematic</em> y <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen1.png',
+            '¿Qué verifica la prueba de costura realizada con material real del lote?',
+          imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Text</em>',
+              texto: 'Solamente la velocidad máxima registrada por la máquina.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: '<em>Layer</em>',
+              texto: 'Únicamente la apariencia externa del hilo de costura.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: '<em>Board</em>',
+              texto:
+                'La compatibilidad de aguja, hilo, puntada y parámetros definidos.',
               esCorrecta: true,
             },
             {
               id: 'd',
-              texto: '<em>Route</em>',
+              texto:
+                'La disponibilidad comercial de los insumos del proveedor.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se identifica la prueba real como comprobación conjunta de materiales, equipos y especificaciones.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos técnicos abordados.',
         },
         {
           id: 5,
-          texto: '¿Qué permite hacer la herramienta <em>Route</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
+          texto:
+            '¿Qué tipo de puntada corresponde habitualmente a la máquina plana de una aguja?',
+          imagen: '@/assets/actividad/imagen5.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto:
-                'Enrutar manualmente las pistas que no se ajustaron automáticamente.',
+              texto: 'El pespunte de clase 300 identificado como tipo 301.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Resaltar las conexiones de los pines.',
+              texto: 'El recubrimiento de clase 600 destinado a bajos.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Crear una nueva capa en el diseño.',
+              texto: 'El sobrehilado de clase 500 para cubrir bordes.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto:
-                'Cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+              texto: 'La cadeneta simple de clase 100 para hilvanar.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se identifica el pespunte 301 como configuración habitual de la máquina plana de una aguja.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos técnicos abordados.',
         },
         {
           id: 6,
           texto:
-            '¿Qué función tiene la herramienta <em>Auto</em> en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
+            '¿Qué función cumple el transporte diferencial al coser tejido de punto?',
+          imagen: '@/assets/actividad/imagen6.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Borrar componentes.',
+              texto: 'Modificar automáticamente el color asignado a cada hilo.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Ajustar automáticamente las pistas en cada componente.',
-              esCorrecta: true,
+              texto:
+                'Aumentar el tamaño del patrón antes del corte industrial.',
+              esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Crear nuevas conexiones de pines.',
+              texto: 'Sustituir la inspección de calidad al final del módulo.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Seleccionar y editar capas.',
-              esCorrecta: false,
+              texto:
+                'Compensar el estiramiento o fruncimiento durante el arrastre.',
+              esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se comprende que el transporte diferencial ayuda a estabilizar el avance del tejido de punto.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos técnicos abordados.',
         },
         {
           id: 7,
           texto:
-            '¿Cuál es una recomendación al ubicar los componentes en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
+            '¿Qué condición debe respetar un aditamento para elaborar ribetes?',
+          imagen: '@/assets/actividad/imagen7.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Colocar los componentes en un solo bloque.',
+              texto: 'La distancia prevista entre los puestos de producción.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Agrupar los componentes en bloques funcionales.',
+              texto:
+                'El ancho terminado definido en la especificación de costura.',
               esCorrecta: true,
             },
             {
               id: 'c',
-              texto: 'Alinear todos los terminales a la derecha.',
+              texto:
+                'La cantidad total de máquinas disponibles por cada sección.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Colocar los terminales lo más alejados posible.',
+              texto: 'El número de operarios asignados a la jornada diaria.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se relaciona la selección del ribeteador con la dimensión terminada exigida.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos técnicos abordados.',
         },
         {
           id: 8,
           texto:
-            '¿Cuál de las siguientes capas se utiliza para añadir texto en el diseño?',
-          imagen: '@/assets/actividad/imagen2.png',
+            '¿Qué aguja resulta adecuada para reducir daños en los bucles del tejido de punto?',
+          imagen: '@/assets/actividad/imagen8.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto:
+                'Una aguja gruesa con punta cortante para atravesar fibras.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: 'Una aguja recta con punta afilada para perforar bucles.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
+              texto:
+                'Una aguja compatible con punta de bola según el material.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'Una aguja de cualquier sistema si conserva el mismo grosor.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se reconoce la función de la punta de bola para desplazar los hilos sin cortarlos.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos técnicos abordados.',
         },
         {
           id: 9,
           texto:
-            'La herramienta <em>Text</em> en la ventana <em>Board</em> solo permite cambiar el color de las capas.',
-          imagen: '@/assets/actividad/imagen3.png',
+            '¿Cuál es una operación propia de la etapa de preparación de prendas en tejido plano?',
+          imagen: '@/assets/actividad/imagen9.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto:
+                'Comprobar el cierre funcional de todos los botones terminados.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto:
+                'Realizar el empaque final del producto completamente revisado.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Efectuar la inspección dimensional de la prenda entregada.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Fusionar vistas y preparar bolsillos antes del ensamble principal.',
               esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se identifica la preparación de componentes como actividad previa a las uniones estructurales.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos técnicos abordados.',
         },
         {
           id: 10,
           texto:
-            'La herramienta <em>Layer</em> permite seleccionar y editar capas para definir márgenes, pistas y componentes.',
-          imagen: '@/assets/actividad/imagen3.png',
+            '¿Qué aspecto debe controlarse durante el montaje de una manga en la sisa?',
+          imagen: '@/assets/actividad/imagen10.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto:
+                'La coincidencia de piquetes y ausencia de pliegues no previstos.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'La cantidad de etiquetas impresas para el empaque final.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'El número de paquetes acumulados en la bodega general.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'La altura de almacenamiento de los lotes ya terminados.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia comprensión del control de aplomos y distribución del recorrido en el montaje.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos técnicos abordados.',
         },
         {
           id: 11,
           texto:
-            'El botón "<em>BOARD</em>" en EAGLE solo sirve para borrar componentes en el diseño.',
-          imagen: '@/assets/actividad/imagen3.png',
+            '¿Qué modalidad de ensamble favorece la redistribución de tareas entre operarios polivalentes?',
+          imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto:
+                'La organización por paquetes con operaciones totalmente aisladas.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto:
+                'La transferencia masiva sin identificación individual de piezas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'La organización modular con puestos próximos y recursos compatibles.',
               esCorrecta: true,
             },
+            {
+              id: 'd',
+              texto:
+                'La distribución por bodega con recorridos de ida y vuelta.',
+              esCorrecta: false,
+            },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se reconoce la flexibilidad del módulo basada en polivalencia y proximidad de equipos.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos técnicos abordados.',
         },
         {
           id: 12,
           texto:
-            'La herramienta <em>Show</em> permite resaltar conexiones para facilitar la identificación de redes.',
+            '¿Qué debe realizarse cuando una costura presenta una densidad distinta de la especificada?',
+          imagen: '@/assets/actividad/imagen2.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Modificar el diseño sin consultar la documentación del producto.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Contar puntadas en la costura real y ajustar previa validación.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto:
+                'Aceptar toda diferencia si el regulador mantiene su posición.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Cambiar el tipo de tejido sin repetir la prueba de costura.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se comprende que la densidad debe medirse sobre la costura obtenida y verificarse nuevamente.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos técnicos abordados.',
+        },
+        {
+          id: 13,
+          texto:
+            '¿Qué familia de puntadas se utiliza frecuentemente para el acabado de bajos en camisetas?',
           imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto:
+                'Las puntadas de recubrimiento correspondientes a la clase 600.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Las puntadas manuales que corresponden a la clase 200.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Las puntadas simples de hilván pertenecientes a la clase 100.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Las puntadas decorativas que sustituyen toda unión estructural.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 13,
-          texto:
-            'La función <em>Auto</em> se utiliza para enrutado automático en la ventana <em>Board</em>.',
-          imagen: '@/assets/actividad/imagen4.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se identifica la clase 600 como recurso habitual para recubrir bajos en prendas de punto.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos técnicos abordados.',
         },
         {
           id: 14,
           texto:
-            'La herramienta <em>Route</em> en la ventana <em>Board</em> ajusta automáticamente todas las pistas del diseño.',
+            '¿Qué caracteriza la construcción plana de una camiseta de tejido de punto?',
           imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto:
+                'Cerrar el cuerpo en tubo antes de preparar todos los componentes.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto:
+                'Aplicar las costuras finales sin definir la secuencia de armado.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Utilizar solamente máquinas cilíndricas para todas las operaciones.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Conservar piezas abiertas y efectuar ciertos bajos antes del cierre.',
               esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se distingue la construcción plana por mantener accesibles las piezas antes del cierre estructural.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos técnicos abordados.',
         },
         {
           id: 15,
           texto:
-            'Es recomendable organizar los componentes en bloques funcionales como transformación y filtrado en la ventana <em>Board</em>.',
-          imagen: '@/assets/actividad/imagen4.png',
+            '¿Qué operación debe preceder al pegado del ribete de cuello en el ejemplo de camiseta básica?',
+          imagen: '@/assets/actividad/imagen5.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'El cierre definitivo de costados y el bajo del cuerpo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'La unión de hombros y la preparación del ribete en anillo.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto:
+                'El planchado final y la colocación del empaque individual.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'La inspección final después de todas las operaciones de costura.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se comprende la relación de precedencia entre unión de hombros, ribete y montaje al escote.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos técnicos abordados.',
+        },
+        {
+          id: 16,
+          texto:
+            '¿Qué efecto produce una línea de confección con paquetes acumulados entre estaciones?',
+          imagen: '@/assets/actividad/imagen6.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'La eliminación automática de restricciones en las máquinas siguientes.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'La mejora garantizada de la calidad de todos los productos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Un aumento del producto en proceso y de las esperas operativas.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto:
+                'La reducción obligatoria del tiempo total de cada referencia.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se reconoce la acumulación como señal de desequilibrio y mayor producto en proceso.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos técnicos abordados.',
+        },
+        {
+          id: 17,
+          texto:
+            '¿Qué actuación corresponde cuando aparecen puntadas saltadas de manera repetida?',
+          imagen: '@/assets/actividad/imagen7.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Continuar el lote y corregir las unidades durante el empaque.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Cambiar el diseño de la prenda sin comprobar la máquina.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Disminuir la inspección para recuperar el ritmo del módulo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Detener, revisar aguja y enhebrado, y validar otra muestra.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Se identifica la intervención controlada antes de reanudar una operación con defectos repetidos.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos técnicos abordados.',
+        },
+        {
+          id: 18,
+          texto:
+            '¿Cómo se calcula la densidad de puntada sobre un tramo de costura?',
+          imagen: '@/assets/actividad/imagen8.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Dividiendo el número de puntadas entre la longitud examinada.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto:
+                'Multiplicando el grosor del hilo por el ancho de la tela.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Restando el margen de costura a la longitud del patrón.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Sumando la velocidad de máquina con el número de agujas.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se demuestra comprensión de la relación entre puntadas contadas y longitud evaluada.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos técnicos abordados.',
+        },
+        {
+          id: 19,
+          texto:
+            '¿Qué indica una prenda cuya medida queda fuera de la tolerancia de la ficha técnica?',
+          imagen: '@/assets/actividad/imagen9.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Que puede aprobarse sin revisión cuando la costura está limpia.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Que cumple automáticamente por conservar la referencia comercial.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Que presenta una desviación dimensional que exige tratamiento técnico.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto:
+                'Que debe aceptarse siempre que conserve el color especificado.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se identifica la tolerancia dimensional como criterio verificable de conformidad del producto.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos técnicos abordados.',
+        },
+        {
+          id: 20,
+          texto:
+            '¿Qué criterio debe orientar la organización ergonómica de un puesto de ensamble?',
+          imagen: '@/assets/actividad/imagen10.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Mantener herramientas alejadas para ampliar los desplazamientos manuales.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Ubicar recursos al alcance y evitar posturas y movimientos innecesarios.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto:
+                'Elevar continuamente los hombros durante la operación repetitiva.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Acumular piezas en cualquier ubicación disponible sobre la mesa.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se comprende la importancia de disponer recursos de forma accesible y reducir exigencias posturales.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos técnicos abordados.',
         },
       ],
-      mensaje_final_aprobado: '¡Excelente! Ha superado la actividad.',
+      mensaje_final_aprobado:
+        'Ha superado la actividad y demuestra apropiación de los contenidos relacionados con el ensamble industrial de prendas en tejido plano y de punto.',
       mensaje_final_reprobado:
-        'Le recomendamos volver a revisar el componente formativo e intentar nuevamente la actividad didáctica.',
-    },
-    parrafo: {
-      tema: 'Comprendiendo el diseño de presupuestos y estrategias de ahorro',
-      titulo: 'Completar frases',
-      introduccion:
-        '<b> Objetivo:</b> identificar conceptos clave relacionados con el presupuesto personal, la cultura del ahorro y la planificación financiera.',
-      instruccion:
-        'Complete correctamente los enunciados con la palabra que falta según los contenidos estudiados en el componente formativo.',
-      imagen: '@/assets/actividad/imagen1.png',
-      barajarPreguntas: true,
-      textos: [
-        {
-          id: 1,
-          texto:
-            'El [respuesta] personal es una herramienta que permite proyectar ingresos y egresos para mantener la estabilidad económica.',
-          respuesta: 'presupuesto',
-        },
-        {
-          id: 2,
-          texto:
-            'La constancia en el cumplimiento del presupuesto refleja un alto nivel de [respuesta] financiera.',
-          respuesta: 'disciplina',
-        },
-        {
-          id: 3,
-          texto:
-            'Ahorrar no es lo que sobra, sino lo que se [respuesta] guardar antes de gastar.',
-          respuesta: 'planifica',
-        },
-        {
-          id: 4,
-          texto:
-            'Un gasto innecesario que puede eliminarse sin afectar la calidad de vida básica se denomina gasto [respuesta].',
-          respuesta: 'discrecional',
-        },
-        {
-          id: 5,
-          texto:
-            'La cultura del ahorro promueve el uso responsable de los [respuesta] disponibles.',
-          respuesta: 'recursos',
-        },
-        {
-          id: 6,
-          texto:
-            'El estado de [respuesta] personales permite analizar la relación entre ingresos y egresos en un periodo determinado.',
-          respuesta: 'resultados',
-        },
-        {
-          id: 7,
-          texto:
-            'Cuando los ingresos son mayores que los egresos se generan una [respuesta] que puede destinarse al ahorro.',
-          respuesta: 'utilidad',
-        },
-        {
-          id: 8,
-          texto:
-            'Uno de los beneficios de ejecutar un presupuesto es la reducción del [respuesta] financiero.',
-          respuesta: 'estrés',
-        },
-        {
-          id: 9,
-          texto:
-            'Evitar gastos impulsivos y mantener límites presupuestales refleja [respuesta] financiera.',
-          respuesta: 'disciplina',
-        },
-        {
-          id: 10,
-          texto:
-            'Contar con un fondo de [respuesta] permite enfrentar gastos inesperados sin afectar el presupuesto.',
-          respuesta: 'emergencia',
-        },
-      ],
+        'No se ha superado la actividad. Se recomienda revisar nuevamente el componente formativo e intentar otra vez la actividad.',
     },
   }),
 }
