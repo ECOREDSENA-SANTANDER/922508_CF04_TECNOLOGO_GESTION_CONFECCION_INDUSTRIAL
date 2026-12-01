@@ -5,7 +5,27 @@
     .titulo-principal.color-acento-contenido
       .titulo-principal__numero
         span 5
-      h1
+      h1 Organización del puesto
+
+
+
+
+
+    separador 
+    #t_5_1.titulo-segundo.mb-5
+      h2 5.1 Alistamiento técnico
+
+
+    separador 
+    #t_5_2.titulo-segundo.mb-5
+      h2 5.2 Condiciones ergonómicas del módulo
+
+
+
+
+
+
+
 
 </template>
 

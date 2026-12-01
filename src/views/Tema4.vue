@@ -5,7 +5,27 @@
     .titulo-principal.color-acento-contenido
       .titulo-principal__numero
         span 4
-      h1 
+      h1 Control técnico del ensamble
+
+
+
+    separador 
+    #t_4_1.titulo-segundo.mb-5
+      h2 4.1 Irregularidades y defectos
+
+
+    separador 
+    #t_4_2.titulo-segundo.mb-5
+      h2 4.2 Parámetros de calidad del producto
+
+    separador 
+    #t_4_3.titulo-segundo.mb-5
+      h2 4.3 Verificación frente a la ficha técnica
+
+
+
+
+
 
 </template>
 

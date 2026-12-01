@@ -1,8 +1,9 @@
 export default {
   global: {
-    Name: 'Nombre del recurso educativo',
-    Description: 'Descripción del RED',
-    imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.svg',
+    Name: 'Ensamble industrial de prendas en tejido plano y de punto',
+    Description:
+      'El componente aborda los requerimientos técnicos necesarios para organizar y ejecutar el ensamble industrial de prendas en tejido plano y tejido de punto. Comprende la interpretación de documentación técnica, materiales e insumos, selección y alistamiento de maquinaria y aditamentos, etapas de preparación, ensamble y terminación, modalidades de organización del proceso, secuencias de armado y parámetros técnicos de costura. Incluye además la identificación y control de irregularidades y defectos, la verificación del producto frente a la ficha técnica y la organización técnica y ergonómica del puesto de trabajo.',
+    //imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.svg',
     fondoBannerPrincipal: '@/assets/curso/portada/fondo-banner-principal.png',
     imagenesDecorativasBanner: [
       {
@@ -31,22 +32,22 @@ export default {
       {
         nombreRuta: 'tema1',
         numero: '1',
-        titulo: 'Estructura del costo de confección',
+        titulo: 'Requerimientos técnicos del ensamble',
         desarrolloContenidos: true,
         subMenu: [
           {
             numero: '1.1',
-            titulo: 'Materiales',
+            titulo: 'Terminología y documentación de confección',
             hash: 't_1_1',
           },
           {
             numero: '1.2',
-            titulo: 'Mano de obra',
+            titulo: 'Materiales, insumos y especificaciones de costura',
             hash: 't_1_2',
           },
           {
             numero: '1.3',
-            titulo: 'Costos indirectos de fabricación',
+            titulo: 'Maquinaria, aditamentos y alistamiento',
             hash: 't_1_3',
           },
         ],
@@ -54,22 +55,22 @@ export default {
       {
         nombreRuta: 'tema2',
         numero: '2',
-        titulo: 'Clasificación y localización de costos',
+        titulo: 'Confección en tejido plano',
         desarrolloContenidos: true,
         subMenu: [
           {
             numero: '2.1',
-            titulo: 'Costos fijos y variables',
+            titulo: 'Preparación, ensamble y terminación',
             hash: 't_2_1',
           },
           {
             numero: '2.2',
-            titulo: 'Costos directos e indirectos',
+            titulo: 'Modalidades de organización del ensamble',
             hash: 't_2_2',
           },
           {
             numero: '2.3',
-            titulo: 'Centros de costo',
+            titulo: 'Operaciones y control de puntadas',
             hash: 't_2_3',
           },
         ],
@@ -77,17 +78,17 @@ export default {
       {
         nombreRuta: 'tema3',
         numero: '3',
-        titulo: 'Asignación técnica de recursos',
+        titulo: 'Confección en tejido de punto',
         desarrolloContenidos: true,
         subMenu: [
           {
             numero: '3.1',
-            titulo: 'Recursos productivos y capacidad operativa',
+            titulo: 'Configuración de líneas y módulos',
             hash: 't_3_1',
           },
           {
             numero: '3.2',
-            titulo: 'Criterios de distribución del costo',
+            titulo: 'Secuencias de armado',
             hash: 't_3_2',
           },
         ],
@@ -95,22 +96,22 @@ export default {
       {
         nombreRuta: 'tema4',
         numero: '4',
-        titulo: 'Cálculo y proyección',
+        titulo: 'Control técnico del ensamble',
         desarrolloContenidos: true,
         subMenu: [
           {
             numero: '4.1',
-            titulo: 'Valor minuto de planta',
+            titulo: 'Irregularidades y defectos',
             hash: 't_4_1',
           },
           {
             numero: '4.2',
-            titulo: 'Valor minuto de mano de obra',
+            titulo: 'Parámetros de calidad del producto',
             hash: 't_4_2',
           },
           {
             numero: '4.3',
-            titulo: 'Costo estimado de la orden de producción',
+            titulo: 'Verificación frente a la ficha técnica',
             hash: 't_4_3',
           },
         ],
@@ -118,23 +119,18 @@ export default {
       {
         nombreRuta: 'tema5',
         numero: '5',
-        titulo: '',
+        titulo: 'Organización del puesto',
         desarrolloContenidos: true,
         subMenu: [
           {
             numero: '5.1',
-            titulo: 'Valor minuto de planta',
+            titulo: 'Alistamiento técnico',
             hash: 't_5_1',
           },
           {
             numero: '5.2',
-            titulo: 'Valor minuto de mano de obra',
+            titulo: 'Condiciones ergonómicas del módulo',
             hash: 't_5_2',
-          },
-          {
-            numero: '5.3',
-            titulo: 'Costo estimado de la orden de producción',
-            hash: 't_5_3',
           },
         ],
       },
