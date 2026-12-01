@@ -99,6 +99,7 @@ figcaption
 .bg1
   background-color: #D0D7DC
 
+.bg22,
 .bg2
   background-color: #D0D7DC
   @media (min-width: 1300px)
@@ -106,6 +107,8 @@ figcaption
 .foto-pc
   @media (max-width: 1300px)
     display: none
+.bg22
+  background-color: #BBDFEE
 
 .bg3
   background-color: #BBDFEE
@@ -113,7 +116,8 @@ figcaption
 .bg4
   background-color: #FBE8D7
 
-
+.bg5
+  background-color: #EDF7FB
 
 
 
@@ -234,9 +238,40 @@ figcaption
     max-width: 100%
     max-height: 100%
 
+.tarjeta-audio 
+  border: 3px solid
+.tarjeta-audio.color-acento-botones .tarjeta-audio__texto 
+  color: black
+.fst-italic 
+  font-style: normal !important
+.tarjeta.color-secundario i
+  color: #000
+.tarjeta-audio.color-acento-botones .tarjeta-audio__texto
+  color: black
+  font-style: normal !important
+.tarjeta.color-secundario * 
+  color: #000
+.tarjeta.color-primario * 
+    color: black
 
-
-
+.acordion__accion__btn--b
+  background-color: #FFD548
+  transition: all 0.3s ease-out
+  border:#FFD548
+  color: black
+.acordion__activo
+  background-color: #BBDFEE !important
+  transition: all 0.3s ease-out
+  h3
+    color: black !important
+.tarjeta--grey
+  border-radius: 20px
+  background-color: #513013
+  h3
+    color: white
+.acordion.press .acordion__activo .acordion__accion__btn--b
+  background-color:#FFD548
+  color: black
 
 
 
@@ -295,7 +330,8 @@ figcaption
 
 
 //////////////////////////////////////TABLAS////////////////////////////////////
-
+.bgw
+  background-color: #FFFFFF
 .tabla-a
   --min: 500px
   container-type: inline-size
@@ -348,45 +384,6 @@ figcaption
   
   
   
-.bgw
-  background-color: #FFFFFF
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
 
-
-
-  &.tab9
-    td
-      padding: 15.5px 12px
-  &.tab10
-    th:nth-child(1)
-      width: 25%
-    th:nth-child(2)
-      width: 25%
-    th:nth-child(3)
-      width: 25%
-    th:nth-child(4)
-      width: 25%
-    td
-      padding: 12px 12px
-.tabla-a
-  &.tab11
-    --min: 400px !important
-    
-.tabla-a
-  &.tab7,
-  &.tab9,
-  &.tab11
-    th:not(:first-child),
-    td:not(:first-child)
-      text-align: center
+  
+  
