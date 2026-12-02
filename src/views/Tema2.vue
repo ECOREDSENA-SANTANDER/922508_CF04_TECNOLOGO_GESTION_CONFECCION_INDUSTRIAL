@@ -75,6 +75,10 @@
               ).mb-0
                 p.mb-0 
 
+    .tit-doble--azul.mb-5(data-aos="fade-left")
+      img.tit-doble__ico(:src="require_src('@/assets/curso/tema1/maquina.svg')")
+      h3.mb-0 Ensamble de la prenda
+
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
       .col-lg-7
         p.mb-3 El ensamble integra las piezas preparadas mediante costuras que cumplen funciones estructurales, funcionales o decorativas. La secuencia debe respetar las relaciones entre componentes. Un bolsillo se posiciona mientras el delantero permanece accesible; un cuello se prepara antes de montarlo al escote; una cremallera se instala cuando la abertura todavía permite manipularla, y las costuras internas se ejecutan antes de cerrar las zonas que impedirían el acceso de la máquina.
@@ -144,7 +148,7 @@
         p.mb-3 La terminación reúne las operaciones necesarias para completar la funcionalidad y la apariencia. Incluye la colocación de elementos de cierre, la elaboración de presillas, la limpieza de hilos, el planchado, la revisión dimensional y el acondicionamiento para la entrega. Estas actividades no corrigen automáticamente los errores originados durante el ensamble. Una costura torcida, un componente desplazado o una diferencia dimensional debe tratarse según el procedimiento de control, no ocultarse mediante planchado.
         p.mb-0 El planchado intermedio ayuda a abrir, asentar o direccionar márgenes antes de que otras piezas dificulten su manipulación. El planchado final busca estabilizar la presentación, definir formas y retirar marcas admisibles del proceso. En ambos casos deben controlarse temperatura, presión, tiempo, humedad y contacto, conforme a la composición y al acabado del material. Una condición inadecuada puede producir brillo, cambio de tonalidad, marcas, encogimiento o deformación (Carr & Latham, 2000).
 
-    .row.g-0.align-items-stretch.mb-5
+    .row.g-0.align-items-stretch.mb-0
       .col-auto.foto-pc(data-aos="fade-right")
         img.img-t.d-block(src='@/assets/curso/tema2/6.png', alt="")
       .col(data-aos="fade-left")
@@ -152,6 +156,11 @@
           p.mb-4.mx-lg-2 #[b Ejemplo de control]
           p.mb-4.mx-lg-2 Antes de elaborar los ojales de una camisa, se comprueba la posición indicada en la ficha técnica, la orientación de cada ojal y su relación con el diámetro del botón. La verificación previa evita que un error de ubicación afecte la alineación del frente cuando la prenda ya se encuentra terminada.
           p.mb-0.mx-lg-2 La liberación de la prenda exige confirmar que los componentes funcionen, las medidas se encuentren dentro de las tolerancias establecidas y la apariencia corresponda con la muestra aprobada. También deben revisarse la limpieza, la correcta colocación de etiquetas y la ausencia de elementos que puedan afectar el uso, como extremos de hilo excesivos, agujas rotas, piezas metálicas sueltas o residuos del proceso.
+
+
+    separador 
+    #t_2_2.titulo-segundo.mb-5
+      h2 2.2 Modalidades de organización del ensamble
 
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
       .col-lg-7
@@ -201,7 +210,7 @@
                 td La transferencia cambia entre preparación, subconjuntos y ensamble principal.
                 td Permite adaptar el flujo a la referencia, aunque requiere reglas claras de identificación y entrega.
 
-    .row.justify-content-center.align-items-center.mb-0(data-aos="fade-left")
+    .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
       .col-lg-8
         AcordionA.press(tipo="b" clase-tarjeta="tarjeta tarjeta--grey")
           .row.align-items-center(titulo="Paquetes progresivos")
@@ -222,29 +231,298 @@
       .col-lg-4.d-none.d-lg-block
         img(src='@/assets/curso/tema2/8.png')
 
+    .row.justify-content-center.align-items-center(data-aos="fade-right").mb-5
+      .col-lg-12
+        .bloque-texto-g.color-terciario.p-3.p-lg-5.p-md-4
+          .bloque-texto-g__img(
+            :style="{'background-image': `url(${require_src('@/assets/curso/tema2/9.png')})`}"
+          )
+          .bloque-texto-g__texto.p-lg-5.p-4
+            p.mb-0 #[b Ejemplo de organización]
+            br 
+            br 
+            p.mb-0 En la fabricación de una camisa, los bolsillos, cuellos y puños pueden prepararse en secciones independientes. Posteriormente, los subconjuntos se entregan a la línea principal en cantidades equivalentes a la mezcla de tallas programada. Si se preparan 100 cuellos, pero solo 80 pares de puños, la línea no dispone de 100 juegos completos y la diferencia debe resolverse antes del montaje final.
 
+    .tit-doble--azul.mb-5(data-aos="fade-left")
+      img.tit-doble__ico(:src="require_src('@/assets/curso/tema1/maquina.svg')")
+      h3.mb-0 Selección de la modalidad
 
+    .row.justify-content-center.align-items-end.mb-0
+      .col-lg-3
+        img(src='@/assets/curso/tema2/10.png')
+      .col-lg-9
+        p.mb-4 La modalidad debe relacionarse con el volumen, la variedad de referencias, la complejidad constructiva, el tamaño del lote, la disponibilidad de maquinaria y la frecuencia de cambios. También se examinan la distancia entre puestos, el nivel de producto en proceso, la necesidad de trazabilidad y la posibilidad de controlar los subconjuntos antes de su integración.
+        .row.g-0.align-items-stretch.mb-0
+          .col-lg-auto.foto-pc(data-aos="fade-right")
+            img.img-t(src='@/assets/curso/tema2/11.svg')
+          .col(data-aos="fade-left")
+            .bg6.h-100.d-flex.flex-column.justify-content-center.p-4
+              .tit-etiqueta.mb-4
+                h4.mb-0 Criterio de decisión
+              p.mb-0 Una modalidad resulta técnicamente adecuada cuando mantiene la continuidad del ensamble sin perder identificación, calidad ni correspondencia entre componentes. La velocidad de una operación aislada no compensa un flujo con acumulaciones, faltantes o entregas incompletas.
 
-
-
-
-
-
-    separador 
-    #t_2_2.titulo-segundo.mb-5
-      h2 2.2 Modalidades de organización del ensamble
 
     separador 
     #t_2_3.titulo-segundo.mb-5
       h2 2.3 Operaciones y control de puntadas
 
+    .row.align-items-center.mb-5
+      .col-lg-1.col-md-2.col-5
+        img.img-t.mb-lg-0.mb-4(src='@/assets/curso/tema2/12.svg')
+      .col-lg-11.col-md-10
+        p.mb-0 Una operación de confección describe la transformación ejecutada sobre una pieza o conjunto de piezas. Puede incluir posicionar, doblar, unir, sobrehilar, pespuntar, reforzar, montar o fijar un componente. Para definirla de manera completa se requiere identificar el material de entrada, el método, la máquina, la puntada, la costura, los aditamentos y el criterio de aceptación.
 
-
+    .row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
+      .col-lg-7
+        p.mb-4 La puntada y la costura son conceptos relacionados, pero no equivalentes. La puntada corresponde a la configuración formada por uno o varios hilos; la costura se refiere a la disposición mediante la cual se relacionan las capas o bordes del material. La ISO 4915 clasifica y designa los tipos de puntada, mientras que la ISO 4916 clasifica las costuras según la configuración de los materiales involucrados (ISO, 1991a, 1991b). 
+        .bg5.p-4.mb-0
+          p.mb-0.mx-lg-3.mt-lg-2 #[b Diferencia esencial]
+          p.mb-0.mx-lg-3.mb-lg-2 Dos operaciones pueden utilizar la misma puntada y formar costuras diferentes. Asimismo, una misma configuración de costura puede ejecutarse con puntadas distintas cuando la especificación del producto, el material y el desempeño esperado lo permitan.
+      .col-lg-5.d-none.d-lg-block
+        img(src='@/assets/curso/tema2/13.png')
 
     .tit-doble--azul.mb-5(data-aos="fade-left")
       img.tit-doble__ico(:src="require_src('@/assets/curso/tema1/maquina.svg')")
-      h3.mb-0 
+      h3.mb-0 Operaciones de costura
 
+    p.mb-4 Las operaciones deben redactarse mediante una descripción que permita reconocer la acción y su resultado. Expresiones como «coser bolsillo» son insuficientes si no se indican la posición, la puntada, el margen, la orientación, los remates y el criterio dimensional.
+
+    .row.justify-content-center.align-items-center.mb-5
+      .col-lg-12
+        .titulo-sexto.mb-4
+          h5 Tabla 10.
+          | Relación entre operaciones de confección y variables de control
+        .tabla-a.tab10.mb-0
+          table
+            thead
+              tr
+                th Tipo de operación
+                th Finalidad
+                th Variables de control
+                th Desviaciones posibles
+            tbody
+              tr
+                td Unión estructural
+                td Integrar piezas que forman el cuerpo de la prenda.
+                td Tipo de costura, puntada, margen, alineación, densidad y remate.
+                td Costura abierta, margen irregular, desplazamiento o fruncimiento.
+              tr
+                td Sobrehilado de bordes
+                td Controlar el deshilachado y estabilizar el borde cortado.
+                td Ancho de corte, cobertura del borde, tensión y posición de la cuchilla.
+                td Borde expuesto, corte excesivo, ondulación o bucles sueltos.
+              tr
+                td Pespunte
+                td Fijar márgenes, estabilizar bordes o aportar un acabado visible.
+                td Distancia al borde, paralelismo, densidad, color del hilo y continuidad.
+                td Línea desviada, distancia variable, empalmes visibles o tensión irregular.
+              tr
+                td Montaje de componentes
+                td Incorporar mangas, cuellos, pretinas, vistas u otros elementos.
+                td Piquetes, centros, distribución del recorrido, simetría y orientación.
+                td Pliegues no previstos, torsión, asimetría o desajuste dimensional.
+              tr
+                td Refuerzo
+                td Aumentar la estabilidad en puntos sometidos a esfuerzo.
+                td Longitud, ubicación, densidad y cobertura del área crítica.
+                td Refuerzo desplazado, insuficiente o concentrado fuera del punto de carga.
+              tr
+                td Fijación de insumos
+                td Incorporar cierres, elásticos, etiquetas, botones u otros elementos.
+                td Posición, orientación, funcionalidad y seguridad de la fijación.
+                td Desplazamiento, interferencia funcional, desprendimiento o deformación.
+
+    .tit-doble--azul.mb-5(data-aos="fade-left")
+      img.tit-doble__ico(:src="require_src('@/assets/curso/tema1/maquina.svg')")
+      h3.mb-0 Selección de la puntada
+
+    .row.align-items-center.mb-5
+      .col-lg-1.col-md-2.col-5
+        img.img-t.mb-lg-0.mb-4(src='@/assets/curso/tema2/14.svg')
+      .col-lg-11.col-md-10
+        p.mb-0 La puntada debe elegirse según la función de la unión y el comportamiento del tejido. En materiales estables puede priorizarse una formación con baja movilidad; en tejidos planos con componente elastomérico puede requerirse mayor capacidad de extensión. También se consideran la resistencia, la apariencia, el consumo de hilo, la posibilidad de deshacer la unión y la compatibilidad con la maquinaria.
+    
+    p.mb-5 Entre las puntadas empleadas en prendas de tejido plano se encuentran:
+
+    .row.justify-content-center.align-items-stretch.mb-lg-5.mb-4(data-aos="fade-left")
+      .col-lg-3.col-md-6.mb-lg-0.mb-4
+        .h-100.bg7.p-4
+          .caja-img.mb-4
+            img(src='@/assets/curso/tema2/15.svg')
+          h4.mb-4.text-center Puntada 301
+          p.mb-0 Forma una puntada de cierre con hilo de aguja y bobina. Se utiliza en uniones, pespuntes y operaciones que requieren una apariencia definida en ambas caras.
+      .col-lg-3.col-md-6.mb-lg-0.mb-4
+        .h-100.bg7.p-4
+          .caja-img.mb-4
+            img(src='@/assets/curso/tema2/15.svg')
+          h4.mb-4.text-center Puntada 401
+          p.mb-0 Corresponde a una puntada de cadeneta formada con hilo de aguja y enlazador. Puede aportar mayor capacidad de extensión que la puntada 301, aunque su aplicación depende de la construcción y del riesgo de descosido.
+      .col-lg-3.col-md-6.mb-lg-0.mb-4
+        .h-100.bg7.p-4
+          .caja-img.mb-4
+            img(src='@/assets/curso/tema2/15.svg')
+          h4.mb-4.text-center Puntada 504
+          p.mb-0 Forma un sobrehilado de tres hilos utilizado para cubrir bordes y controlar el deshilachado.
+      .col-lg-3.col-md-6.mb-lg-0.mb-4
+        .h-100.bg7.p-4
+          .caja-img.mb-4
+            img(src='@/assets/curso/tema2/15.svg')
+          h4.mb-4.text-center Puntada 516
+          p.mb-0 Combina una línea de unión con el cubrimiento del borde y puede utilizarse cuando la operación exige cerrar y sobrehilar simultáneamente.
+    
+    p.mb-5 Estas designaciones permiten comunicar técnicamente el tipo de puntada sin depender de denominaciones locales. Sin embargo, el código por sí solo no define la costura completa: también deben especificarse la configuración de los materiales, la densidad, el margen y los parámetros asociados con la operación (ISO, 1991a, 1991b).
+
+    .tit-doble--azul.mb-5(data-aos="fade-left")
+      img.tit-doble__ico(:src="require_src('@/assets/curso/tema1/maquina.svg')")
+      h3.mb-0 Densidad de puntada
+
+    .row.justify-content-center.align-items-center.mb-5
+      .col-lg-7
+        p.mb-4 La densidad expresa el número de puntadas contenidas en una longitud determinada. Puede registrarse en puntadas por centímetro o por pulgada, pero la unidad debe declararse para evitar interpretaciones erróneas.
+        .titulo-sexto.mb-3
+          h5 Figura 1.
+          | Fórmula  de densidad de puntada
+        img(src='@/assets/curso/tema2/17.svg', alt='Ecuación para calcular la densidad de puntada, expresada como D igual a N dividido entre L, donde D representa la densidad de puntada, N el número de puntadas contadas y L la longitud evaluada.')
+      .col-lg-5
+        img(src='@/assets/curso/tema2/16.png')
+
+    .row.g-0.align-items-stretch.mb-5
+      .col-auto.foto-pc(data-aos="fade-right")
+        img.img-t.d-block(src='@/assets/curso/tema2/18.png', alt="")
+      .col(data-aos="fade-left")
+        .bg22.h-100.d-flex.flex-column.justify-content-center.p-4
+          p.mb-4.mx-lg-2 #[b Ejemplo de verificación]
+          p.mb-4.mx-lg-2 La ficha técnica establece una densidad de 4,0 ± 0,5 puntadas por centímetro. En una longitud de 10 centímetros se cuentan 39 puntadas:
+          .titulo-sexto.mb-3
+            h5 Figura 2.
+            | Ejemplo de  aplicación de la fórmula
+          img.mb-4(src='@/assets/curso/tema2/19.svg', alt='Aplicación de la fórmula de densidad de puntada con 39 puntadas contadas en una longitud de 10 centímetros, cuyo resultado es una densidad de 3,9 puntadas por centímetro.')
+          p.mb-0 El resultado se encuentra dentro del intervalo permitido, comprendido entre 3,5 y 4,5 puntadas por centímetro. 
+
+    p.mb-5 Una densidad elevada no garantiza por sí sola una costura resistente. El exceso de perforaciones puede deteriorar determinados tejidos, mientras que una densidad insuficiente puede reducir la estabilidad o permitir aberturas entre puntadas. El valor debe establecerse mediante pruebas compatibles con el material, el hilo, la aguja, la puntada y el uso previsto de la prenda (Carr & Latham, 2000).
+
+    .tit-doble--azul.mb-5(data-aos="fade-left")
+      img.tit-doble__ico(:src="require_src('@/assets/curso/tema1/maquina.svg')")
+      h3.mb-0 Balance y tensión de los hilos
+
+    
+    
+    
+    .row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
+      .col-lg-7
+        .bg5.p-4.mb-4 
+          p.mb-0.mt-lg-2.mb-lg-2.mx-lg-3 La tensión regula la entrega de los hilos durante la formación de la puntada. En una puntada 301, el entrelazamiento debe ubicarse dentro del espesor de los materiales. Cuando el hilo inferior aparece sobre la superficie o el superior se desplaza hacia el reverso, existe un desequilibrio que debe corregirse mediante el ajuste técnico correspondiente.
+        p.mb-0 No todas las irregularidades se solucionan aumentando o reduciendo la tensión. La causa también puede encontrarse en un enhebrado incorrecto, una aguja deteriorada, un hilo incompatible, una bobina mal instalada, acumulación de residuos, presión inadecuada del prensatelas o alimentación irregular. Modificar un parámetro sin revisar las demás condiciones puede ocultar temporalmente el defecto y generar otro problema.
+      .col-lg-5.d-none.d-lg-block
+        img(src='@/assets/curso/tema2/20.png')
+
+    .tit-doble--azul.mb-5(data-aos="fade-left")
+      img.tit-doble__ico(:src="require_src('@/assets/curso/tema1/maquina.svg')")
+      h3.mb-0 Aguja, hilo y material
+
+    .row.justify-content-center.align-items-end.mb-5
+      .col-lg-4
+        .bg1.p-4
+          p.mb-0.mt-lg-3.mb-lg-2.mx-lg-2 La aguja debe corresponder con el grosor y la estructura del tejido, el título del hilo y la máquina. Una aguja excesivamente gruesa aumenta el tamaño de las perforaciones; una demasiado fina puede flexionarse, romperse o formar puntadas irregulares. El estado de la punta también influye en la integridad del tejido.
+      .col-lg-4
+        img(src='@/assets/curso/tema2/21.png')
+      .col-lg-4
+        img.img-t.mb-4(src='@/assets/curso/tema2/22.svg')
+        p.mb-0 El hilo debe satisfacer las exigencias de resistencia, flexibilidad, apariencia y comportamiento durante la costura. Su selección no se limita al color: también intervienen la composición, el título, la torsión, el acabado y la compatibilidad con la aguja. La combinación debe comprobarse sobre el material real, incluida la cantidad de capas prevista para la operación (Glock & Kunz, 2005).
+
+    .tit-doble--azul.mb-5(data-aos="fade-left")
+      img.tit-doble__ico(:src="require_src('@/assets/curso/tema1/maquina.svg')")
+      h3.mb-0 Control durante el proceso
+
+    p.mb-4 El control de puntadas se realiza antes, durante y después de la operación. Una muestra inicial permite verificar la configuración antes de liberar la producción; las revisiones periódicas detectan variaciones derivadas del uso, y la inspección posterior confirma el cumplimiento del resultado.
+
+    .row.justify-content-center.align-items-center.mb-5
+      .col-lg-12
+        .titulo-sexto.mb-4
+          h5 Tabla 11.
+          | Control técnico de las puntadas durante el proceso
+        .tabla-a.tab11.mb-0
+          table
+            thead
+              tr
+                th Momento
+                th Aspectos por revisar
+                th Decisión técnica
+            tbody
+              tr
+                td Antes de iniciar
+                td Enhebrado, aguja, hilo, puntada programada, densidad, guías, margen y muestra inicial.
+                td Autorizar el inicio únicamente cuando la muestra coincida con la especificación.
+              tr
+                td Durante la operación
+                td Formación de la puntada, alimentación, alineación, tensión, roturas de hilo y estabilidad del material.
+                td Detener y ajustar cuando la variación comprometa la costura o pueda reproducirse en el lote.
+              tr
+                td En el cambio de paquete
+                td Correspondencia de referencia, talla, color, insumos y configuración de la máquina.
+                td Confirmar que el ajuste continúa siendo válido para el nuevo conjunto.
+              tr
+                td Después de la operación
+                td Continuidad, remates, densidad, margen, apariencia del derecho y condición del reverso.
+                td Transferir únicamente las unidades que cumplan el criterio establecido.
+              tr
+                td Ante una irregularidad
+                td Alcance del defecto, unidades posiblemente afectadas y momento del último control conforme.
+                td Segregar, identificar y revisar las unidades comprendidas desde la última verificación aceptada.
+
+    .tit-doble--azul.mb-5(data-aos="fade-left")
+      img.tit-doble__ico(:src="require_src('@/assets/curso/tema1/maquina.svg')")
+      h3.mb-0 Irregularidades asociadas con la puntada
+
+
+    .row.justify-content-center.align-items-end.mb-5
+      .col-lg-7
+        p.mb-3 Las irregularidades deben describirse por su manifestación y no únicamente mediante expresiones generales como «costura defectuosa». Entre las condiciones observables se encuentran puntadas saltadas, roturas de hilo, bucles, tensión desequilibrada, densidad variable, fruncimiento, alimentación desigual, remates incompletos y perforación visible del material.
+        p.mb-0 La evaluación debe identificar si el origen probable se relaciona con la máquina, el método, la aguja, el hilo, la manipulación o el material. Por ejemplo, el fruncimiento puede asociarse con tensión excesiva, alimentación diferencial entre capas, encogimiento del hilo o incompatibilidad entre la construcción del tejido y la costura. Por esta razón, una corrección no debe definirse sin comprobar primero las condiciones que producen la irregularidad.
+      .col-lg-5
+        img(src='@/assets/curso/tema2/23.png')
+
+    .row.g-0.align-items-stretch.mb-5
+      .col-lg-auto.foto-pc(data-aos="fade-right")
+        img.img-t(src='@/assets/curso/tema2/24.svg')
+      .col(data-aos="fade-left")
+        .bg6.h-100.d-flex.flex-column.justify-content-center.p-4
+          .tit-etiqueta.mb-4
+            h4.mb-0 Ruta breve de análisis
+          ol.lista-ol--cuadro.lista-ol--separador.mb-0
+            li.d-flex.mb-2
+              .lista-ol--cuadro__vineta
+                span a
+              p.mb-0 #[b Manifestación:] la costura presenta ondulación.
+            li.d-flex.mb-2
+              .lista-ol--cuadro__vineta
+                span b
+              p.mb-0 #[b Comprobación:] se revisan la tensión, el sistema de alimentación, la presión del prensatelas, la densidad y el comportamiento del material.
+            li.d-flex.mb-2
+              .lista-ol--cuadro__vineta
+                span c
+              p.mb-0 #[b Ajuste:] se modifica una condición controlada y se elabora una nueva muestra.
+            li.d-flex.mb-0
+              .lista-ol--cuadro__vineta
+                span d
+              p.mb-0 #[b Validación:] se compara la muestra con la ficha técnica antes de continuar la producción.
+
+    .tit-doble--azul.mb-5(data-aos="fade-left")
+      img.tit-doble__ico(:src="require_src('@/assets/curso/tema1/maquina.svg')")
+      h3.mb-0 Irregularidades asociadas con la puntada
+
+    .row.justify-content-center.align-items-center.mb-0(data-aos="fade-right")
+      .col-lg-9
+        p.mb-4 La inspección visual no reemplaza la evaluación funcional. Una costura puede tener apariencia uniforme y, aun así, presentar resistencia insuficiente o deslizamiento de los hilos del tejido. La resistencia debe analizarse como el resultado conjunto del material, la configuración de la costura, la puntada, el hilo, la densidad y la calidad de ejecución.
+        .row.g-0.align-items-center.mb-3
+          .col-lg-auto
+            img.img-t.d-block(src='@/assets/curso/tema2/25.svg', alt="")
+          .col.ps-lg-3
+            .bg5.p-4.mb-0
+              p.mb-0.mt-lg-2.mb-lg-2 La ISO 13935-1 establece un procedimiento de tira para determinar la fuerza máxima de rotura de costuras rectas cuando la fuerza se aplica perpendicularmente a la unión. La ISO 13935-2:2026 establece el método de agarre para evaluar esa misma propiedad. Ambos procedimientos se aplican principalmente a tejidos planos y requieren condiciones de ensayo controladas (ISO, 2014, 2026). 
+        p.mb-0 El deslizamiento de los hilos en la costura constituye una condición diferente de la rotura. Se presenta cuando los sistemas de hilos del tejido se desplazan y generan una abertura visible junto a la unión. Las partes 1 y 2 de la ISO 13936 establecen métodos para determinar la resistencia al deslizamiento en tejidos planos, respectivamente mediante abertura fija y carga fija (ISO, 2004a, 2004b). 
+      .col-lg-3.d-none.d-lg-block
+        img(src='@/assets/curso/tema2/26.png')
 
 
 </template>

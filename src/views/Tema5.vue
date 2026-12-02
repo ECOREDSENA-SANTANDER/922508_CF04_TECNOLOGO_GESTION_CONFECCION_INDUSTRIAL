@@ -23,6 +23,32 @@
 
 
 
+    .tit-doble--azul.mb-5(data-aos="fade-left")
+      img.tit-doble__ico(:src="require_src('@/assets/curso/tema1/maquina.svg')")
+      h3.mb-0 
+
+    .tit-doble--azul.mb-5(data-aos="fade-left")
+      img.tit-doble__ico(:src="require_src('@/assets/curso/tema1/maquina.svg')")
+      h3.mb-0 
+
+    .tit-doble--azul.mb-5(data-aos="fade-left")
+      img.tit-doble__ico(:src="require_src('@/assets/curso/tema1/maquina.svg')")
+      h3.mb-0 
+
+
+    .tit-doble--azul.mb-5(data-aos="fade-left")
+      img.tit-doble__ico(:src="require_src('@/assets/curso/tema1/maquina.svg')")
+      h3.mb-0 
+
+
+    .tit-doble--azul.mb-5(data-aos="fade-left")
+      img.tit-doble__ico(:src="require_src('@/assets/curso/tema1/maquina.svg')")
+      h3.mb-0 
+
+
+    .tit-doble--azul.mb-5(data-aos="fade-left")
+      img.tit-doble__ico(:src="require_src('@/assets/curso/tema1/maquina.svg')")
+      h3.mb-0 
 
 
 
