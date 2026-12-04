@@ -99,6 +99,7 @@ figcaption
 .bg1
   background-color: #D0D7DC
 
+.bg222,
 .bg22,
 .bg2
   background-color: #D0D7DC
@@ -109,6 +110,8 @@ figcaption
     display: none
 .bg22
   background-color: #BBDFEE
+.bg222
+  background-color: #F6D0AF
 
 .bg3
   background-color: #BBDFEE
@@ -240,6 +243,11 @@ figcaption
   &:before 
     background-color: #E88A38
   
+.cajon.color-acento-cont
+  background-color: #D0D7DC
+  &:before 
+    background-color: #163B50
+
 .fon
   padding: 1.2rem
   @media (min-width: 768px)
@@ -304,7 +312,35 @@ figcaption
   background-color:#FFD548
   color: black
 
-
+.cuadro-formula
+  display: flex
+  flex-wrap: wrap
+  &__eq
+    flex: 0 0 100%
+    display: flex
+    align-items: center
+    justify-content: center
+    padding: 1.25rem 1rem
+    background-color: #D0D7DC
+    p
+      font-size: 2.25rem
+      font-weight: 500
+      line-height: 1.1
+      color: #17384F
+  &__cond
+    flex: 1 1 100%
+    display: flex
+    align-items: center
+    padding: 1.25rem 1.5rem
+    background-color: #163B50
+    p
+      color: #fff
+  @media (min-width: 768px)
+    flex-wrap: nowrap
+    &__eq
+      flex: 0 0 41%
+    &__cond
+      flex: 1
 
 
 

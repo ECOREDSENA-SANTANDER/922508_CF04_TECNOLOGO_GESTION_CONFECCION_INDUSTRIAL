@@ -19,9 +19,9 @@
             p.mb-0 El ensamble constituye una de las etapas centrales del proceso de confección industrial porque transforma las piezas previamente cortadas en una prenda estructurada de acuerdo con las especificaciones definidas para el producto. Para realizar esta transformación de manera controlada no basta con ejecutar operaciones de costura; es necesario interpretar previamente la ficha técnica, reconocer las características de los materiales, seleccionar la maquinaria adecuada, organizar la secuencia de operaciones y verificar que cada unión cumpla con los parámetros establecidos.
         p.mb-0 Las condiciones de ensamble varían de acuerdo con el tipo de material y con la construcción de la prenda. El tejido plano presenta una estructura relativamente estable en las direcciones de urdimbre y trama, mientras que el tejido de punto posee mayor capacidad de elongación y recuperación. Estas diferencias influyen en la elección de puntadas, agujas, hilos, sistemas de alimentación, aditamentos y métodos de manipulación, por lo que la misma operación no debe aplicarse de manera idéntica a todos los materiales.
 
-    p.mb-5 La secuencia de operaciones relaciona cada pieza con los componentes que debe recibir y con el estado que entrega a la operación siguiente. Su organización afecta la estabilidad de las costuras y la detección de irregularidades antes de que se repitan en el lote. La articulación entre documentación, materiales, maquinaria y métodos permite ejecutar y verificar prendas de tejido plano y de punto, considerando las condiciones técnicas y ergonómicas del puesto.
+    p.mb-5(data-aos="fade-left") La secuencia de operaciones relaciona cada pieza con los componentes que debe recibir y con el estado que entrega a la operación siguiente. Su organización afecta la estabilidad de las costuras y la detección de irregularidades antes de que se repitan en el lote. La articulación entre documentación, materiales, maquinaria y métodos permite ejecutar y verificar prendas de tejido plano y de punto, considerando las condiciones técnicas y ergonómicas del puesto.
 
-    .row.justify-content-center.align-items-center           
+    .row.justify-content-center.align-items-center(data-aos="fade-right")           
       .col-lg-12
         figure
           .video

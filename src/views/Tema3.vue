@@ -20,12 +20,12 @@
       h2 3.1 Configuración de líneas y módulos
 
     .row.align-items-center.mb-5
-      .col-lg-1.col-md-2.col-5
-        img.img-t.mb-lg-0.mb-4(src='@/assets/curso/tema3/2.svg')
-      .col-lg-11.col-md-10
+      .col-lg-1.d-none.d-lg-block
+        img.img-t(src='@/assets/curso/tema3/2.svg')
+      .col-lg-11
         p.mb-0 Una línea de producción es la disposición de puestos, máquinas y personas a través de la cual las piezas cortadas recorren la secuencia de operaciones hasta convertirse en prendas. Su configuración no se reduce a la ubicación física de las máquinas. Comprende también la manera en que el trabajo llega a cada puesto, la cantidad de producto en proceso que se acumula, el número de tareas que asume cada operario y el grado de colaboración entre ellos.
 
-    .row.justify-content-center.align-items-center.mb-0(data-aos="fade-right")
+    .row.justify-content-center.align-items-center.mb-4(data-aos="fade-right")
       .col-lg-7
         p.mb-0 Kincade et al. (2013) proponen cinco atributos para distinguir los sistemas de producción de prendas. El primero es el flujo de trabajo, que puede ser de empuje, cuando el producto en proceso impulsa el avance, o de arrastre, cuando la demanda del puesto siguiente determina el movimiento. Los otros cuatro son el método de recuperación del trabajo, el nivel de producto en proceso, el número de tareas por operario y la interacción entre operarios. Con estos atributos, los autores lograron diferenciar empíricamente los sistemas de paquetes, de paquetes progresivos y modular en una muestra de fabricantes estadounidenses. La Tabla 12 aplica esos atributos a las tres configuraciones de línea de uso habitual en la confección de punto.
       .col-lg-5.d-none.d-lg-block
@@ -35,7 +35,7 @@
       .col-lg-12
         .titulo-sexto.mb-4
           h5 Tabla 12.
-          | Control técnico de las puntadas durante el proceso
+          | Atributos de las configuraciones de línea en serie, por grupos y modular
         .tabla-a.tab12.mb-0
           table
             thead
@@ -154,7 +154,7 @@
     p.mb-5 El flujo dentro de un módulo se analiza siguiendo el recorrido de la pieza desde la entrada de los cortes hasta la salida de la prenda armada. El análisis observa cinco aspectos:
 
     .row.justify-content-center.align-items-center.mb-5
-      .col-lg-5
+      .col-lg-5.d-none.d-lg-block
         img(src='@/assets/curso/tema3/6.png')
       .col-lg-7
         .ol.lista-ol--cuadro.lista-ol--separador.mb-0
@@ -179,9 +179,9 @@
               span e
             p.mb-0 La continuidad de la entrega entre operarios.
 
-    p.mb-5 Un módulo que mantiene paquetes completos entre máquinas conserva la apariencia de célula, pero funciona en realidad como una línea en serie compacta, con flujo de empuje y producto en proceso elevado.
+    p.mb-4 Un módulo que mantiene paquetes completos entre máquinas conserva la apariencia de célula, pero funciona en realidad como una línea en serie compacta, con flujo de empuje y producto en proceso elevado.
 
-    .row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
+    .row.justify-content-center.align-items-center.mb-0(data-aos="fade-right")
       .col-lg-7
         p.mb-4 Los retrocesos merecen atención especial. Cuando la pieza debe volver a una máquina por la que ya pasó, por ejemplo, para recubrir el cuello después de haber pegado las mangas, el flujo se interrumpe y se generan esperas. Este tipo de interrupción suele tener su origen en una secuencia de armado mal ordenada o en una disposición de máquinas que no sigue el recorrido de la prenda.
         .cajon.color-acento-contenido.p-4.mb-0(data-aos="fade-left")
@@ -189,12 +189,17 @@
       .col-lg-5.d-none.d-lg-block
         img(src='@/assets/curso/tema3/7.png')
 
+
+    separador 
+    #t_3_2.titulo-segundo.mb-5
+      h2 3.2 Secuencias de armado
+
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
       .col-lg-7
         p.mb-3 La secuencia de armado es el orden lógico en que se ejecutan las operaciones necesarias para transformar las piezas cortadas en una prenda terminada. Glock y Kunz (2005) incluyen la descomposición del producto en operaciones como una etapa del análisis del producto cosido. A partir de esa descomposición se decide qué operaciones existen, en qué orden se realizan y con qué recursos. La secuencia no es una lista arbitraria. Cada operación crea las condiciones físicas que la siguiente necesita y, en algunos casos, impide realizar después otras que debieron ejecutarse antes.
         .row.g-0.align-items-center.mb-0
-          .col-lg-auto
-            img.img-t.d-block(src='@/assets/curso/tema3/9.svg', alt="")
+          .col-lg-auto.d-none.d-lg-block
+            img.img-t.d-block(src='@/assets/curso/tema3/9.svg')
           .col.ps-lg-3
             p.mb-0 En la confección de punto, la secuencia tiene una relación estrecha con la maquinaria disponible. Un mismo producto puede armarse con órdenes diferentes según la planta disponga o no de máquinas de base cilíndrica, recubridoras con aditamentos para ribetes o tejido tubular en el ancho requerido.
       .col-lg-5.d-none.d-lg-block
@@ -251,12 +256,12 @@
 
     .row.justify-content-center.align-items-center.mb-5
       .col-lg-5
-        .bg5.p-4
+        .bg5.p-4.mb-lg-0.mb-4
           p.mb-0.mt-lg-4.mb-lg-3.mx-lg-2 La construcción de una secuencia se apoya en relaciones de dependencia entre operaciones. Una operación precede a otra cuando la segunda necesita el resultado de la primera, cuando la primera deja de ser posible una vez cerrada la prenda o cuando la primera queda oculta bajo la segunda en la prenda terminada. Junto con estas relaciones obligatorias, intervienen criterios de conveniencia. Entre ellos están mantener la pieza plana mientras sea posible, reducir el número de veces que se voltea o se reorienta la prenda, agrupar operaciones que usan la misma máquina y ubicar puntos de verificación antes de las operaciones que hacen difícil corregir un defecto.
-      .col-lg-3
+      .col-lg-3.d-none.d-lg-block
         img(src='@/assets/curso/tema3/11.svg')
       .col-lg-4
-        img.img-t.mb-3(src='@/assets/curso/tema3/12.svg')
+        img.img-t.mb-3.d-none.d-lg-block(src='@/assets/curso/tema3/12.svg')
         p.mb-0 La guía técnica de Wright et al. (2016) sobre la confección de camisetas de punto sigue un orden coherente con esos criterios. Primero se unen y estabilizan los hombros y se termina el escote. Después se pegan las mangas a la sisa, se cierran los costados haciendo coincidir el encuentro de las axilas y, por último, se hacen los bajos de manga y de cuerpo. Los mismos autores recomiendan reforzar la costura de hombro con una cinta o un orillo de tejido plano para limitar su alargamiento. Esa recomendación explica por qué el cierre de hombros encabeza la secuencia: el escote se apoya en una costura de hombro que ya debe estar estabilizada.
 
     p.mb-5 #[b Ejemplo de secuencia para camiseta básica]
@@ -332,8 +337,8 @@
         .bg3.p-4.mb-4
           p.mb-0 La etiqueta se pega después de recubrir el cuello para que la costura de recubrimiento no la atrape ni la desplace. Este orden es una decisión de ejemplo. Algunas especificaciones ubican la etiqueta bajo el recubrimiento o la sustituyen por estampación, y en esos casos la operación cambia de posición o desaparece.
         .row.g-0.align-items-center.mb-0
-          .col-lg-auto
-            img.img-t.d-block(src='@/assets/curso/tema3/14.svg', alt="")
+          .col-lg-auto.d-none.d-lg-block
+            img.img-t.d-block(src='@/assets/curso/tema3/14.svg')
           .col.ps-lg-3
             p.mb-0 Antes de liberar una secuencia, conviene contrastarla con la ficha técnica en cuatro aspectos: que cada unión se ejecute con la puntada y la máquina especificadas, que ninguna operación quede imposibilitada por una anterior, que los bajos y acabados resulten con la apariencia exigida y que la prenda armada en una muestra coincida con la muestra aprobada.
       .col-lg-4.d-none.d-lg-block
@@ -346,39 +351,13 @@
 
     .row.g-0.align-items-stretch.mb-0
       .col-auto.foto-pc(data-aos="fade-right")
-        img.img-t.d-block(src='@/assets/curso/tema3/15.png', alt="")
+        img.img-t.d-block(src='@/assets/curso/tema3/15.png')
       .col(data-aos="fade-left")
         .bg2.h-100.d-flex.flex-column.justify-content-center.p-4
           .tit-doble--azul.mb-4.mx-lg-2
-            img.tit-doble__ico(:src="require_src('@/assets/curso/tema1/maquinaa.svg')", alt="")
+            img.tit-doble__ico(:src="require_src('@/assets/curso/tema1/maquinaa.svg')")
             h3.mb-0 Relación entre secuencia y configuración de la línea
           p.mb-0.mx-lg-2 La secuencia de armado y la configuración de la línea se condicionan mutuamente. La secuencia define qué máquinas intervienen y en qué orden, y la configuración determina si ese orden puede seguirse sin retrocesos ni esperas. En un módulo, una secuencia con subensambles paralelos permite que dos operarios trabajen al mismo tiempo sobre partes distintas de la misma prenda. En una línea en serie, la misma secuencia exige prever un punto de encuentro donde las partes preparadas se reúnan con el cuerpo de la prenda sin acumulaciones.
-
-
-
-    separador 
-    #t_3_2.titulo-segundo.mb-5
-      h2 3.2 Secuencias de armado
-
-
-
-
-
-
-
-
-
-
-
-    .tit-doble--azul.mb-5(data-aos="fade-left")
-      img.tit-doble__ico(:src="require_src('@/assets/curso/tema1/maquina.svg')")
-      h3.mb-0 
-
-
-    .tit-doble--azul.mb-5(data-aos="fade-left")
-      img.tit-doble__ico(:src="require_src('@/assets/curso/tema1/maquina.svg')")
-      h3.mb-0 
-
 
 
 </template>

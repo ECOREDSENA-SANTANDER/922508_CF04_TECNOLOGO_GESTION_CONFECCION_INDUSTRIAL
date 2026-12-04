@@ -20,15 +20,15 @@
     #t_1_1.titulo-segundo.mb-5
       h2 1.1 Terminología y documentación de confección
     
-    p.mb-5 En una planta de confección, la instrucción «pegar el bolsillo con doble pespunte» moviliza decisiones sobre máquina, aguja, distancia entre hileras, densidad de puntada y posición. Si quien emite la instrucción y quien la ejecuta interpretan los términos de manera distinta, el error se reproduce en todo el lote. Por esa razón, la terminología técnica funciona como un instrumento de control y no como un repertorio de palabras.
+    p.mb-lg-5.mb-4 una planta de confección, la instrucción «pegar el bolsillo con doble pespunte» moviliza decisiones sobre máquina, aguja, distancia entre hileras, densidad de puntada y posición. Si quien emite la instrucción y quien la ejecuta interpretan los términos de manera distinta, el error se reproduce en todo el lote. Por esa razón, la terminología técnica funciona como un instrumento de control y no como un repertorio de palabras.
 
     .row.justify-content-center.align-items-center.mb-5
       .col-lg-5
-        p.mb-0 Dos conceptos se confunden con frecuencia: puntada y costura. La norma ISO 4915 define la puntada como la unidad de conformación que resulta de uno o más hilos que se entrelazan, se enlazan entre sí o atraviesan el material (International Organization for Standardization [ISO], 1991a). La costura, en cambio, es la unión o el acabado obtenido mediante una sucesión de puntadas aplicada sobre una o varias capas de material. Su configuración se describe por la manera en que se disponen las piezas en la sección transversal (ISO, 1991b). En términos prácticos, la puntada describe cómo se forma el hilo, y la costura describe cómo quedan dispuestas las telas. Una misma puntada de seguridad puede producir costuras distintas, y una misma costura sobrepuesta puede ejecutarse con diferentes clases de puntada.
-      .col-lg-3
+        p.mb-lg-0.mb-4 Dos conceptos se confunden con frecuencia: puntada y costura. La norma ISO 4915 define la puntada como la unidad de conformación que resulta de uno o más hilos que se entrelazan, se enlazan entre sí o atraviesan el material (International Organization for Standardization [ISO], 1991a). La costura, en cambio, es la unión o el acabado obtenido mediante una sucesión de puntadas aplicada sobre una o varias capas de material. Su configuración se describe por la manera en que se disponen las piezas en la sección transversal (ISO, 1991b). En términos prácticos, la puntada describe cómo se forma el hilo, y la costura describe cómo quedan dispuestas las telas. Una misma puntada de seguridad puede producir costuras distintas, y una misma costura sobrepuesta puede ejecutarse con diferentes clases de puntada.
+      .col-lg-3.d-none.d-lg-block
         img(src='@/assets/curso/tema1/2.svg')
       .col-lg-4
-        img.img-t.mb-2(src='@/assets/curso/tema1/3.svg')
+        img.img-t.mb-2.d-none.d-lg-block(src='@/assets/curso/tema1/3.svg')
         p.mb-0 Colovic (2015) explica que la puntada se forma por tres mecanismos de interacción del hilo: el entrelazado entre hilos distintos, el enlazado de un bucle a través de otro bucle de un hilo diferente y el autoenlazado, en el que el bucle pasa a través de otro formado por el mismo hilo. Esta distinción tiene consecuencias productivas. Las puntadas de pespunte, formadas por entrelazado, son estables y difíciles de destejer, mientras que las cadenetas, basadas en bucles, ofrecen mayor extensibilidad, pero pueden deshacerse si un extremo queda sin asegurar (Tyler, 2008).
 
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
@@ -180,8 +180,8 @@
           p.mb-4 El grosor del hilo se expresa mediante su densidad lineal. El sistema tex, establecido en ISO 1144, es el sistema universal recomendado para expresar esta magnitud (ISO, 2016), y su unidad básica es el tex:
           p.mb-0 #[b Tex = (1000 × m) / L]
         .row.g-0.align-items-center.mb-0
-          .col-lg-auto
-            img.img-t.d-block(src='@/assets/curso/tema1/8.svg', alt="")
+          .col-lg-auto.d-none.d-lg-block
+            img.img-t.d-block(src='@/assets/curso/tema1/8.svg')
           .col.ps-lg-3
             p.mb-0 En la fórmula, m es la masa de una muestra de hilo expresada en gramos y #[b L], su longitud en metros. El resultado se expresa en tex, equivalente a gramos por cada 1000 metros. Un valor más alto indica un hilo más grueso. La fórmula se aplica a muestras de longitud conocida medidas en condiciones de laboratorio controladas, porque la humedad modifica la masa.
       .col-lg-4.d-none.d-lg-block
@@ -254,11 +254,11 @@
 
     .row.g-0.align-items-stretch.mb-5
       .col-auto.foto-pc(data-aos="fade-right")
-        img.img-t.d-block(src='@/assets/curso/tema1/12.png', alt="")
+        img.img-t.d-block(src='@/assets/curso/tema1/12.png')
       .col(data-aos="fade-left")
         .bg2.h-100.d-flex.flex-column.justify-content-center.p-4
           .tit-doble--azul.mb-5.mx-lg-2
-            img.tit-doble__ico(:src="require_src('@/assets/curso/tema1/maquinaa.svg')", alt="")
+            img.tit-doble__ico(:src="require_src('@/assets/curso/tema1/maquinaa.svg')")
             h3.mb-0 Especificaciones de costura
           p.mb-0.mx-lg-2 Una especificación de costura reúne los parámetros que definen cómo debe quedar cada unión. Incluye la clase y el tipo de puntada, la clase y el tipo de costura, la densidad de puntada, el hilo y la aguja, el margen, el ancho o la distancia entre hileras y, cuando corresponde, la tolerancia admitida. La norma ASTM D6193 identifica la categoría, la formación y el propósito general de los tipos de puntada y de costura. También incorpora recomendaciones de ensamble y señala que la densidad de puntada influye en la resistencia, la elasticidad, la durabilidad y la seguridad de la costura (ASTM International, 2025).
 
@@ -372,22 +372,26 @@
                           td Pasadores y tirillas.
                   p.mb-0 #[b Límite de interpretación:] la clase de costura no determina por sí sola la máquina ni la puntada. Una costura sobrepuesta de clase 1 puede ejecutarse con pespunte 301, con cadeneta 401 o con sobrehilado 514. La decisión depende del material, de la función de la unión y de la especificación del cliente.
 
+    .tit-doble--azul.mb-5(data-aos="fade-left")
+      img.tit-doble__ico(:src="require_src('@/assets/curso/tema1/maquina.svg')")
+      h3.mb-0 Densidad de puntada
+    
     .row.justify-content-center.align-items-center.mb-4(data-aos="fade-right")
       .col-lg-8
         p.mb-4 La densidad de puntada expresa cuántas puntadas se forman en una longitud determinada de costura. En el sector se expresa con frecuencia en puntadas por pulgada (PPP). Milosavljevic et al. (2025) encontraron que la resistencia de la costura aumentó con la densidad de puntada en las telas de algodón evaluadas, junto con la densidad y el grosor de los hilos de trama. Ese resultado no autoriza a elevar la densidad sin límite. ASTM International (2025) advierte que este parámetro debe determinarse cuidadosamente según el material, porque también interviene en la elasticidad y la durabilidad de la costura. El control operativo de la densidad durante la producción se desarrolla en el apartado 2.3. Aquí interesa su lectura como parte de la especificación.
-        .bg3.p-3.mb-3
+        .bg3.p-3.mb-lg-3.mb-4
           p.mb-4 Muchas máquinas electrónicas se programan en milímetros de longitud de puntada, mientras que la ficha técnica puede expresar la exigencia en PPP. La conversión se realiza así:
           p.mb-0 #[b L = 25,4 / PPP]
           p.mb-0 #[b ppc = PPP / 2,54]
         .row.g-0.align-items-center.mb-0
-          .col-lg-auto
-            img.img-t(src='@/assets/curso/tema1/13.svg', alt="")
+          .col-lg-auto.d-none.d-lg-block
+            img.img-t(src='@/assets/curso/tema1/13.svg')
           .col.ps-lg-3
             p.mb-0 En las fórmulas, #[b L] es la longitud nominal de puntada en milímetros, #[b PPP] el número de puntadas por pulgada, #[b ppc] el número de puntadas por centímetro, 25,4 el número de milímetros de una pulgada y 2,54 el número de centímetros de una pulgada.
       .col-lg-4.d-none.d-lg-block
         img(src='@/assets/curso/tema1/14.png')
     
-    p.mb-5 Ejemplo: una ficha que especifica 12 PPP corresponde a una longitud nominal de 25,4 / 12 ≈ 2,12 mm y a unas 12 / 2,54 ≈ 4,7 puntadas por centímetro. En una máquina cuyo regulador avanza en fracciones de milímetro, el ajuste inicial se ubicaría en el valor más próximo a 2,1 mm. Ese ajuste se confirma luego sobre una muestra cosida con el material real.
+    p.mb-5 #[b Ejemplo:] una ficha que especifica 12 PPP corresponde a una longitud nominal de 25,4 / 12 ≈ 2,12 mm y a unas 12 / 2,54 ≈ 4,7 puntadas por centímetro. En una máquina cuyo regulador avanza en fracciones de milímetro, el ajuste inicial se ubicaría en el valor más próximo a 2,1 mm. Ese ajuste se confirma luego sobre una muestra cosida con el material real.
 
     .row.justify-content-center.align-items-center.mb-0(data-aos="fade-right")
       .col-lg-5.d-none.d-lg-block
@@ -403,9 +407,9 @@
       h2 1.3 Maquinaria, aditamentos y alistamiento
 
     .row.align-items-center.mb-5
-      .col-lg-1.col-md-2.col-5
-        img.img-t.mb-lg-0.mb-4(src='@/assets/curso/tema1/16.svg')
-      .col-lg-11.col-md-10
+      .col-lg-1.d-none.d-lg-block
+        img.img-t(src='@/assets/curso/tema1/16.svg')
+      .col-lg-11
         p.mb-0 La maquinaria de confección se clasifica de manera útil a partir de la puntada que forma, porque esa puntada es la que exige la especificación. Tyler (2008) organiza la maquinaria de costura alrededor de los tipos de puntada y de las operaciones que resuelven. Jana (2015) complementa esa organización con dos variables de diseño que inciden en la selección: el tipo de base y el tipo de transporte. A las máquinas de puntada continua se suman las de ciclo, que ejecutan automáticamente un patrón de puntadas de longitud y forma definidas, como los ojales, la fijación de botones o las presillas (Jana, 2015).
     
     .row.justify-content-center.align-items-center.mb-5
@@ -456,12 +460,12 @@
 
     .row.justify-content-center.align-items-end.mb-5
       .col-lg-4
-        .bg1.p-4
+        .bg1.p-4.mb-lg-0.mb-4
           p.mb-0.mt-lg-3.mb-lg-2 La base de la máquina determina cómo puede manipularse la pieza durante la costura. Jana (2015) describe varias configuraciones. La base plana se emplea en la mayoría de las uniones, la de cilindro facilita el trabajo en zonas tubulares como puños y bocamangas, y la de columna permite acceder a piezas con relieve. La de brazo con alimentación hacia afuera, propia de la cerradora de codo, permite cerrar costuras de piezas ya tubulares sin desarmarlas. Cuando la operación se asigna a una máquina con base inadecuada, el operario debe compensar con manipulaciones adicionales que afectan la regularidad de la costura y el tiempo de la operación.
-      .col-lg-3
+      .col-lg-3.d-none.d-lg-block
         img(src='@/assets/curso/tema1/17.png')
       .col-lg-5
-        img.img-t.mb-4(src='@/assets/curso/tema1/18.svg')
+        img.img-t.mb-4.d-none.d-lg-block(src='@/assets/curso/tema1/18.svg')
         p.mb-0 El tipo de transporte también es un criterio de selección. Jana (2015) diferencia el transporte por dientes inferiores, el transporte diferencial, el transporte con aguja y los sistemas de transporte superior e inferior combinados, y señala que la elección del transporte influye en la consistencia de la calidad. La relación es directa en tejido de punto: el transporte diferencial permite compensar la tendencia del material a estirarse o fruncirse durante el arrastre. En tejido plano de varias capas, los sistemas de transporte combinado reducen el desplazamiento relativo entre capas. El funcionamiento interno de estos mecanismos y su calibración son objeto de procedimientos técnicos de mantenimiento. En el ensamble interesa reconocer qué transporte exige la operación.
 
     .tit-doble--azul.mb-5(data-aos="fade-left")
@@ -538,7 +542,7 @@
 
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
       .col-lg-7
-        p.mb-3 Varias fallas del área de costura tienen su origen en un alistamiento incompleto. Carvalho et al. (2015) identifican como problemas habituales del área de costura el fruncido de la costura y otras deformaciones superficiales. También señalan los daños causados por la aguja, los problemas en el arrastre del material, las fallas en la formación de la puntada y la rotura del hilo. Desde la perspectiva del alistamiento, estos problemas pueden relacionarse con decisiones previas al ensamble. Una aguja de grosor o punta inadecuados puede dañar el material, y un hilo incompatible con el ojo de la aguja puede provocar puntadas saltadas o roturas (Groz-Beckert, 2015). Un transporte que no corresponde al material, por su parte, puede desplazar o deformar las capas. 
+        p.mb-lg-3.mb-4 Varias fallas del área de costura tienen su origen en un alistamiento incompleto. Carvalho et al. (2015) identifican como problemas habituales del área de costura el fruncido de la costura y otras deformaciones superficiales. También señalan los daños causados por la aguja, los problemas en el arrastre del material, las fallas en la formación de la puntada y la rotura del hilo. Desde la perspectiva del alistamiento, estos problemas pueden relacionarse con decisiones previas al ensamble. Una aguja de grosor o punta inadecuados puede dañar el material, y un hilo incompatible con el ojo de la aguja puede provocar puntadas saltadas o roturas (Groz-Beckert, 2015). Un transporte que no corresponde al material, por su parte, puede desplazar o deformar las capas. 
         .cajon.color-acento-b.p-4.mb-0(data-aos="fade-left")
           p.mb-0 #[b Error frecuente:] mantener en una máquina la aguja de la referencia anterior cuando cambia el material del lote. Una aguja que funcionaba sin daño en un tejido plano grueso puede perforar los bucles de un tejido de punto fino. El defecto suele aparecer solo después del lavado o del uso, cuando el lote ya ha sido entregado.
       .col-lg-5.d-none.d-lg-block
